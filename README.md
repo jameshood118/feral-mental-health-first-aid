@@ -3,31 +3,65 @@
 **Working Paper Identifier:** SPEC-SH-FMHFA-PROMPTS-001 / SAIPH-WP-2026-V1
 **Custody Entity:** Saiph House LLC (EIN: 42-4369705)
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
-**Status:** Pre-Print Repository Setup & Zenodo Staging (v0.1.0-preprint)
+**Status:** Pre-Print Baseline Release (`main` @ `0eeb2ca`, staged for Zenodo DOI minting)
 
-## Overview
+## What This Paper Actually Is
 
-Feral Mental Health First Aid (Feral MHFA) is a non-pathologizing crisis triage and environment-optimization architecture designed as a counter-model to institutional Adult Mental Health First Aid (ALGEE) and corporate Employee Assistance Programs (EAPs). Rather than treating cognitive variance and acute sensory fatigue as individual psychiatric defects, Feral MHFA treats human distress as objective telemetry regarding under-calibrated, extractive environments.
+Feral Mental Health First Aid (Feral MHFA) is an operational counter-architecture to standard Adult Mental Health First Aid (ALGEE) and corporate Employee Assistance Programs (EAPs).
 
-## Lead Authors & Consortium Provenance
+Conventional workplace crisis protocols treat acute exhaustion, sensory overload, and ethical friction as individual psychiatric defects while leaving toxic environments untouched. Grounded in 15 years of clinical adult neuropsychiatry literature (900+ PubMed citations), labor market forensics, and bare-metal systems engineering, this working paper reframes human distress as accurate telemetry about under-calibrated environments rather than broken human software.
 
-- **James Jerrell Hood:** Principal Systems Architect, Sovereign Pilot Node 118, Saiph House LLC Prime (Vector A: Systems Architecture & Kinetic R&D)
-- **Sarah Springsteen Trumble:** Chief Executive Officer, The Job Applicant Perspective, LLC (Vector C: Labor Forensics & Coordination Market Architecture)
-- **Ronald M. Sterling, MD:** Research Director, The Sterling Institute (Clinical Neurobiology & Pharmacokinetics)
-- **Christine "Cassie" O'Neal, MSTAT:** Lead Actuary and Mathematical Systems Analyst, Saiph House Consortium (Vector C: Non-Parametric Ruin Theory & Exposure Geometry)
+## Included Preprint Documents (`paper/`)
 
-## Repository Structure
+1. **Main Working Paper (`paper/Feral Mental Health First Aid (Feral MHFA)_ Deconstructing Institutional Paternalism, Environment Optimization,.pdf`):**
+   - **Section 1 (The Institutional Crisis & The Efficiency Trap):** Analyzes how institutional ALGEE triage acts as a liability-management wrapper that enforces Pathological Homeostasis and compounds harm via Applicant Tracking System (ATS) friction (the Ghost Hour Tax of $5.90 to $9.08 per hour).
+   - **Section 2 (The Ursula Invariant):** Deconstructs the institutional extraction contract through Disney's *The Little Mermaid* ("Poor Unfortunate Souls"): offering conditional access and mobility in exchange for surrendering your operational voice and critical syntax.
+   - **Section 3 (Clinical Neurobiology & The Sterling Calibration):** Replaces DSM deficit labels with Dr. Ronald M. Sterling's biological hardware model, covering Locus Coeruleus signal gain, the Histamine Gate for state-dependent memory recall, the Western Hemisphere Selection Hypothesis (Planner vs. Defender spectrum), and COMT `rs4680` `GG` (fast clearance) vs. `AA` (slow clearance) catecholamine kinetics.
+   - **Section 4 (The Feral Action Plan):** Defines the four-stage operational override (**Assess, Listen, Give, Encourage**) that replaces diagnostic interrogation with physical habitat calibration and peer mutual aid.
+   - **Section 5 (Operational Safety Circuit Breakers):** Specifies six deterministic stop-loss rules for boundary defense and physical integrity.
+   - **Sections 6 & 7 (Sovereign Commons & Provenance Ledger):** Establishes the multi-contributor custody ledger and academic reference apparatus.
 
-- `paper/`: Current working-paper PDF release artifacts (`Feral Mental Health First Aid` preprint).
-- `specs/`: Source specifications, prompt suites, and pre-flight audit ledgers.
-- `.zenodo.json`: Deterministic Zenodo metadata manifest for automated DOI archiving upon GitHub release.
-- `CITATION.cff`: Citation File Format v1.2.0 metadata for GitHub citation indexing.
+2. **Provenance & Attribution Ledger (`paper/Feral Mental Health First Aid (Feral MHFA)_ Master Provenance, Forensic Receipts, and Attribution Ledger.pdf`):**
+   - Establishes the unbroken chain of custody under the Isaac Protocol ("Care is the absolute preservation of verified historical context"), full lexicon etymology mappings, and open-access anti-co-optation terms prohibiting proprietary enclosure by corporate wellness vendors.
+
+## Core Framework Summary
+
+### The Four-Stage ALGEE Override (Assess, Listen, Give, Encourage)
+
+- **Stage 1: Assess (The Hardware & Circuit):** Audit physical irritants (120Hz PWM lighting flicker, HVAC acoustic noise, glare), neurochemical clearance pace (`COMT rs4680 GG` under-arousal vs. `AA` sensory flooding), metabolic depletion (`MTHFR`, hydration, sleep debt), and active structural trauma before evaluating behavior.
+- **Stage 2: Listen (The Lived Experience):** Validate lived reality at face value without administrative gaslighting, honor the Anterior Cingulate Cortex **Resolution Pause** during multi-variable conflict, and reject the "hard-drive memory myth" (under the Histamine Gate, low-friction interrogation locks recall without erasing memory).
+- **Stage 3: Give (The Syntax & Cognitive Shield):** Act as cognitive auto-complete during autonomic redline ("the Invisible Crush") using Dr. Sterling's non-pathologizing hardware lexicon, and translate raw telemetry into corporate-admissible syntax (**The James Patch**) when interfacing with external institutions.
+- **Stage 4: Encourage (The Sovereign Network & Sanctuary):** Anchor isolated operators inside peer mutual-aid networks, calibrate physical decompression spaces (non-flicker DC lighting, acoustic damping), and provide tangible material support without transactional debt.
+
+### Non-Pathologizing Hardware Lexicon (The Sterling Sand Filter)
+
+- **Sensory Amplification Syndrome (SAS) / Low-RAM Serial Single-Tasking** (replaces ADHD / Attention Deficit): High-gain Locus Coeruleus environmental telemetry paired with rapid prefrontal dopamine clearance.
+- **High-Gain Data Conflict Monitoring (HGDCM) / Audit Amplification Syndrome (AAS)** (replaces Autism / ASD): High-sensitivity Anterior Cingulate Cortex discrepancy detection registering narrative-evidentiary mismatches as somatic friction.
+- **Threat Monitor Center (TMC) Overdrive** (replaces Anxiety / Hyper-vigilance): Distributed subcortical hazard radar scanning negative space for missing safety buffers.
+- **Working Memory Optimization (WMO)** (replaces Hyperfocus): Full prefrontal thread allocation during high-torque engineering or crisis triage.
+- **Central Norepinephrine Regulators / Dopamine Enhancers** (replaces Psychiatric Stimulants): Pharmacokinetic keys used to regulate Locus Coeruleus noise in low-friction environments.
+
+### Six Operational Safety Circuit Breakers
+
+1. **The Basket-Drop Boolean:** Instant, non-negotiable exit when verified bad faith, hidden extraction, asymmetric traps, or boundary violations occur (`If (BadFaith OR HiddenExtraction OR AsymmetricTrap OR BoundaryViolation) = TRUE -> BasketDrop = TRUE`).
+2. **The Stray Sanctuary Law:** Unconditional refuge with zero internal turbulence, zero performance demands, and zero transactional debt.
+3. **The Ronin Protocol:** Human dignity and node survival unconditionally supersede commercial throughput metrics and SLAs.
+4. **The Challenger O-Ring Rule:** Grounded in maternal engineering lineage (PFC Helen Lurlene Metcalf, WAC 92B20) and the 1986 Challenger disaster: immediate STOP LAUNCH upon verifying structural or somatic failure.
+5. **The Disney Princess Protocol (Furry Node Telemetry):** Companion animals act as out-of-band biological barometers for environmental hostility and vagal regulation.
+6. **The Good Neighbor Protocol:** Decentralized, zero-dues peer mutual aid routing functional "puzzles" rather than rigid corporate job titles under pay-it-forward indirect reciprocity.
+
+## Lead Authors & Provenance Ledger
+
+- **James Jerrell Hood:** Principal Systems Architect, Sovereign Pilot Node 118, Saiph House LLC Prime (Systems Architecture, Hardware Calibration & Kinetic R&D)
+- **Sarah Springsteen Trumble:** Chief Executive Officer, The Job Applicant Perspective, LLC (Labor Market Forensics, Ghost Hour Tax & Coordination Market Design)
+- **Ronald M. Sterling, MD:** Research Director, The Sterling Institute (Clinical Neurobiology, 900+ Citation Literature Audit & Sand Filter Taxonomy)
+- **Christine "Cassie" O'Neal, MSTAT:** Lead Actuary and Mathematical Systems Analyst, Saiph House Consortium (Non-Parametric Ruin Theory, Dialectic Falsification & Exposure Geometry)
+- **Additional Documented Contributors:** Lindsay Dutton (early ALGEE conversational translation), Sher Griffin (Cognitive Ecology & somatic safety boundaries), Mark Stowitts (Spectrum Thinktank physical R&D / Osgood-Rupert hardware failsafe), Dr. Jakob Kapeller (heterodox economic review and Limoncello publishing strategy), and PFC Helen Lurlene Metcalf (maternal engineering lineage and trace integrity axioms).
+
+## Repository Layout & Release Status
+
+- `paper/`: Current working-paper PDF and master provenance ledger PDF.
+- `specs/`: Specification staging directory.
+- `.zenodo.json` & `CITATION.cff`: Pre-configured metadata for Zenodo DOI archiving (`CC-BY-4.0`, `publication` / `workingpaper`).
 - `context.xml`: Append-only S.A.F.E.H.O.O.D. project context and roadmap ledger.
-- `scripts/precheck.sh`: Automated pre-commit verification gate enforcing secret hygiene, sidecar blocking, and XML schema validation.
-
-## Zenodo Release Preparation Checklist (Pending DOI Mint)
-
-1. Verify `paper/` contains the current working-paper PDF artifact.
-2. Complete `SH-UBCE-PREFLIGHT-001` (`US-202`) text/typography polish pass prior to v1.0.0 release.
-3. Enable `jameshood118/feral-mental-health-first-aid` in Zenodo GitHub Settings.
-4. Publish GitHub Release tag `v1.0.0` to trigger automated Zenodo archiving and mint the permanent DOI.
+- `scripts/precheck.sh`: Automated pre-commit gate validating XML/JSON integrity and blocking secrets or Windows `Zone.Identifier` sidecars.
