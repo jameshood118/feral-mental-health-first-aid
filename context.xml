@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<project_context_override id="FERAL_MHFA_REPO" parent_master="wsl_python_ecosystem_context.xml" version="1.3.0" last_audited="2026-12-16T10:30:00-05:00">
+<project_context_override id="FERAL_MHFA_REPO" parent_master="wsl_python_ecosystem_context.xml" version="1.4.0" last_audited="2026-12-16T14:00:00-05:00">
   <metadata>
     <owner>James Jerrell Hood (jameshood118)</owner>
     <entity>Saiph House LLC (EIN: 42-4369705)</entity>
@@ -7,8 +7,8 @@
     <skill_registry_ref>Sovereign-Skills (Saiph-House/Sovereign-Skills)</skill_registry_ref>
     <local_path>/home/jameshood118/projects/feral-mental-health-first-aid</local_path>
     <repository_origin>git@github.com:jameshood118/feral-mental-health-first-aid.git</repository_origin>
-    <active_branch>feat/zenodo-v1-preflight</active_branch>
-    <head_commit>3af4cfa</head_commit>
+    <active_branch>feat/add-zenodo-doi-badge</active_branch>
+    <head_commit>de77507</head_commit>
     <purpose>Canonical repository and Zenodo DOI staging ground for the Feral Mental Health First Aid (Feral MHFA) working paper, provenance ledger, and execution specifications.</purpose>
     <append_only_invariant status="ENFORCED">
       <rule>STRICT APPEND-ONLY LOGGING: Never delete, truncate, compress, or overwrite existing XML nodes or historical registry entries during updates. Preserve all prior snapshots and append new timestamped &lt;delta_log&gt; entries chronologically so line count and historical provenance strictly increase.</rule>
@@ -67,7 +67,7 @@
   <ordered_execution_roadmap>
     <step order="1" status="COMPLETED">Initialized /home/jameshood118/projects/feral-mental-health-first-aid with standard S.A.F.E.H.O.O.D. tooling, SSH commit signing, precheck gate, .zenodo.json, CITATION.cff, CC-BY-4.0 LICENSE, and context.xml.</step>
     <step order="2" status="COMPLETED">Verify current working-paper PDF in paper/ and push baseline repository state to origin/main (without minting Zenodo DOI yet).</step>
-    <step order="3" status="IN_PROGRESS">Execute SH-UBCE-PREFLIGHT-001 (US-202) pre-flight text/typography polish pass on feat/zenodo-v1-preflight branch, regenerate clean v1.0.0 PDF, link repo in Zenodo settings, and publish v1.0.0 GitHub Release to mint permanent DOI.</step>
+    <step order="3" status="COMPLETED">Execute SH-UBCE-PREFLIGHT-001 (US-202) pre-flight text/typography polish pass on feat/zenodo-v1-preflight branch, regenerate clean v1.0.0 PDF, link repo in Zenodo settings, and publish v1.0.0 GitHub Release to mint permanent DOI.</step>
   </ordered_execution_roadmap>
   <backlog>
     <item id="FMHFA-001" status="COMPLETED">Run SH-UBCE-PREFLIGHT-001 (US-202) audit pass: confirm author provenance framing, strip any residual NAICS charter drift if desired for academic preprint, hedge SNP phrasing, and verify LaTeX rendering.</item>
@@ -78,5 +78,6 @@
     <entry version="1.1.0" timestamp="2026-12-16T10:00:00-05:00">Ingested 2 working-paper PDF artifacts into paper/ (stripped Zone.Identifier sidecars), updated head_commit to 0e48033, marked roadmap step 2 COMPLETED, and staged baseline release on origin/main prior to Zenodo DOI linking.</entry>
     <entry version="1.2.0" timestamp="2026-12-16T10:05:00-05:00">Replaced bootstrap README.md with full WCAG 2.2 AA documentation synthesized directly from both working-paper PDFs in paper/ (covering the 4-stage ALGEE override, Sterling hardware lexicon, Ursula Invariant, 6 safety circuit breakers, and full provenance ledger) and updated head_commit to 0eeb2ca.</entry>
     <entry version="1.3.0" timestamp="2026-12-16T10:30:00-05:00">Executed SH-UBCE-PREFLIGHT-001 (US-202) on branch feat/zenodo-v1-preflight: archived setup and prompt specifications into specs/, applied 4-point academic preprint audit (4-author provenance framing, NAICS charter-drift cleanup, COMT rs4680 / MTHFR associative hedging, LaTeX fix, and WCAG 2.2 AA list conversion), regenerated clean v1.0.0 PDFs in paper/ (removing trailing-comma draft filename), bumped CITATION.cff and .zenodo.json to 1.0.0, and updated README.md.</entry>
+    <entry version="1.4.0" timestamp="2026-12-16T14:00:00-05:00">Recorded permanent Zenodo DOI 10.5281/zenodo.25303786 (https://doi.org/10.5281/zenodo.25303786) minted from GitHub Release v1.0.0 (main @ de77507); added Zenodo DOI badge to README.md, added doi field to CITATION.cff, marked roadmap step 3 COMPLETED, and opened PR #2 on feat/add-zenodo-doi-badge.</entry>
   </delta_log>
 </project_context_override>
