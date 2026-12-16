@@ -3,7 +3,7 @@
 **Working Paper Identifier:** SPEC-SH-FMHFA-PROMPTS-001 / SAIPH-WP-2026-V1
 **Custody Entity:** Saiph House LLC (EIN: 42-4369705)
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
-**Status:** Pre-Print Baseline Release (`main` @ `0eeb2ca`, staged for Zenodo DOI minting)
+**Status:** Pre-Flight Release Candidate (`v1.0.0` on `feat/zenodo-v1-preflight`, ready for PR merge and Zenodo DOI minting)
 
 ## What This Paper Actually Is
 
@@ -13,7 +13,7 @@ Conventional workplace crisis protocols treat acute exhaustion, sensory overload
 
 ## Included Preprint Documents (`paper/`)
 
-1. **Main Working Paper (`paper/Feral Mental Health First Aid (Feral MHFA)_ Deconstructing Institutional Paternalism, Environment Optimization,.pdf`):**
+1. **Main Working Paper (`paper/Feral-MHFA-Working-Paper-v1.0.0.pdf`):**
    - **Section 1 (The Institutional Crisis & The Efficiency Trap):** Analyzes how institutional ALGEE triage acts as a liability-management wrapper that enforces Pathological Homeostasis and compounds harm via Applicant Tracking System (ATS) friction (the Ghost Hour Tax of $5.90 to $9.08 per hour).
    - **Section 2 (The Ursula Invariant):** Deconstructs the institutional extraction contract through Disney's *The Little Mermaid* ("Poor Unfortunate Souls"): offering conditional access and mobility in exchange for surrendering your operational voice and critical syntax.
    - **Section 3 (Clinical Neurobiology & The Sterling Calibration):** Replaces DSM deficit labels with Dr. Ronald M. Sterling's biological hardware model, covering Locus Coeruleus signal gain, the Histamine Gate for state-dependent memory recall, the Western Hemisphere Selection Hypothesis (Planner vs. Defender spectrum), and COMT `rs4680` `GG` (fast clearance) vs. `AA` (slow clearance) catecholamine kinetics.
@@ -21,7 +21,7 @@ Conventional workplace crisis protocols treat acute exhaustion, sensory overload
    - **Section 5 (Operational Safety Circuit Breakers):** Specifies six deterministic stop-loss rules for boundary defense and physical integrity.
    - **Sections 6 & 7 (Sovereign Commons & Provenance Ledger):** Establishes the multi-contributor custody ledger and academic reference apparatus.
 
-2. **Provenance & Attribution Ledger (`paper/Feral Mental Health First Aid (Feral MHFA)_ Master Provenance, Forensic Receipts, and Attribution Ledger.pdf`):**
+2. **Provenance & Attribution Ledger (`paper/Feral-MHFA-Provenance-Ledger-v1.0.0.pdf`):**
    - Establishes the unbroken chain of custody under the Isaac Protocol ("Care is the absolute preservation of verified historical context"), full lexicon etymology mappings, and open-access anti-co-optation terms prohibiting proprietary enclosure by corporate wellness vendors.
 
 ## Core Framework Summary
@@ -60,8 +60,8 @@ Conventional workplace crisis protocols treat acute exhaustion, sensory overload
 
 ## Repository Layout & Release Status
 
-- `paper/`: Current working-paper PDF and master provenance ledger PDF.
-- `specs/`: Specification staging directory.
+- `paper/`: Clean v1.0.0 working-paper and provenance-ledger PDFs alongside their audited Markdown sources.
+- `specs/`: Archived setup specification (`feral-mhfa-project-setup-spec.md`) and execution prompt suite (`feral-mhfa-execution-prompts.md`).
 - `.zenodo.json` & `CITATION.cff`: Pre-configured metadata for Zenodo DOI archiving (`CC-BY-4.0`, `publication` / `workingpaper`).
 - `context.xml`: Append-only S.A.F.E.H.O.O.D. project context and roadmap ledger.
 - `scripts/precheck.sh`: Automated pre-commit gate validating XML/JSON integrity and blocking secrets or Windows `Zone.Identifier` sidecars.

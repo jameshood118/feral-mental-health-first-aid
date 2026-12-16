@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you cite this working paper or framework, please preserve full multi-author provenance under the Isaac Protocol."
 title: "Feral Mental Health First Aid (Feral MHFA): Deconstructing Institutional Paternalism, Environment Optimization, and Autonomous Node Preservation"
 type: report
-version: 0.1.0-preprint
+version: 1.0.0
 date-released: 2026-12-16
 license: CC-BY-4.0
 repository-code: "https://github.com/jameshood118/feral-mental-health-first-aid"
