@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project_context_override id="FERAL_MHFA_REPO" parent_master="wsl_python_ecosystem_context.xml" version="1.0.0" last_audited="2026-12-16T09:50:00-05:00">
+  <metadata>
+    <owner>James Jerrell Hood (jameshood118)</owner>
+    <entity>Saiph House LLC (EIN: 42-4369705)</entity>
+    <governance_standard>S.A.F.E.H.O.O.D. v5.4.0 / Human OS Manifest v13.0.0 / WCAG 2.2 AA</governance_standard>
+    <skill_registry_ref>Sovereign-Skills (Saiph-House/Sovereign-Skills)</skill_registry_ref>
+    <local_path>/home/jameshood118/projects/feral-mental-health-first-aid</local_path>
+    <repository_origin>git@github.com:jameshood118/feral-mental-health-first-aid.git</repository_origin>
+    <active_branch>main</active_branch>
+    <head_commit>INITIAL_BOOTSTRAP</head_commit>
+    <purpose>Canonical repository and Zenodo DOI staging ground for the Feral Mental Health First Aid (Feral MHFA) working paper, provenance ledger, and execution specifications.</purpose>
+    <append_only_invariant status="ENFORCED">
+      <rule>STRICT APPEND-ONLY LOGGING: Never delete, truncate, compress, or overwrite existing XML nodes or historical registry entries during updates. Preserve all prior snapshots and append new timestamped &lt;delta_log&gt; entries chronologically so line count and historical provenance strictly increase.</rule>
+    </append_only_invariant>
+  </metadata>
+  <saiph_mode_governance>
+    <check_in_ritual name="Chicos_VATC_Three_Questions" replaces="Corporate_Retrospective">
+      <question order="1">What did I learn yesterday?</question>
+      <question order="2">What will I do today?</question>
+      <question order="3">Any blockers?</question>
+    </check_in_ritual>
+    <workflow_doctrine>Human-in-the-loop bare-metal terminal custody (G=1 lock). SAIPH_BASH_FIRST_RULE: Emit executable single-pass bash write commands first without pasting duplicate raw files beforehand, then provide a line-by-line audit breakdown.</workflow_doctrine>
+    <git_branch_gate>
+      <mandate>Execute Branch Gate reconciliation before starting new feature work or opening PRs.</mandate>
+      <step order="1">Fetch and prune remote refs (git fetch --all --prune) and inspect git status -s -uall, git branch -vv, and git stash list.</step>
+      <step order="2">Check open pull requests (gh pr list --state open) and list any unmerged local branches against origin/main.</step>
+      <step order="3">Fast-forward local main to origin/main (or create a dedicated feat/&lt;topic&gt; branch from origin/main) before writing code.</step>
+    </git_branch_gate>
+    <feature_exit_pr_gate>
+      <workflow_model>GitHub Flow + Atomic Vertical Slicing (one feature per branch off origin/main, merged back via PR).</workflow_model>
+      <mandate>Before concluding any feature or switching to a different repository: run repository precheck/lint gates, commit all tracked changes, push the feature branch to origin, and emit a standard GitHub / Azure DevOps Markdown PR description.</mandate>
+    </feature_exit_pr_gate>
+  </saiph_mode_governance>
+  <wskr_scanner_protocol version="1.0.0">
+    <designation>WSKR Scanners (seaQuest DSV Whisker / Feline and Catfish Barbel Tactile Recon)</designation>
+    <mandate>All read-only repository, filesystem, archive, and database X-ray diagnostics operate strictly as tactile WSKR probes.</mandate>
+    <rule id="WSKR-01">Strict Read-Only Sensing: Inspect directory trees, file sizes, schemas, SQLite counts, and AST shapes without mutating target files.</rule>
+    <rule id="WSKR-02">Zero-Secret Redaction Gate: Never print raw API keys, tokens, .env* secrets, or unmasked PII payloads; emit only variable names, structural shapes, counts, and hashes.</rule>
+  </wskr_scanner_protocol>
+  <hopper_overflow_protocol version="1.0.0">
+    <rule id="BUCKET-99">Fail closed on unrecognized data drops. Never delete or discard unparsed files; route unhandled inputs into an overflow directory with byte verification until dedicated parser rules are promoted via Rule-of-3.</rule>
+  </hopper_overflow_protocol>
+  <toolchains_and_editors>
+    <filesystem_rule>All Linux/WSL2 repositories, virtual environments, and Git clones reside on ext4 inside /home/jameshood118/projects/ rather than /mnt/c/ to avoid 9P I/O bottlenecks and file-lock failures.</filesystem_rule>
+    <venv_standard>Python workspaces use a local project-root .venv managed via uv venv and pyproject.toml, importing shared heavy lifters from editable saiph-core.</venv_standard>
+    <editor_lock>Configure .vscode/settings.json with "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python" and UTF-8 LF line endings.</editor_lock>
+  </toolchains_and_editors>
+  <boundaries_and_exclusions>
+    <exclusion id="excl_tjap" status="HARD_BOUNDARY">The Job Applicant Perspective (TJAP) remains strictly on Windows C:\code\ and is excluded from WSL2 automation, cleanup, or migration scripts.</exclusion>
+    <boundary id="bnd_windows_powershell" status="HYBRID_COEXISTENCE">Windows-bound GitHub repositories relying on PowerShell, .NET/C#, or Windows-native frontends remain on Windows drives; Linux-native Python, ETL, and AI orchestration reside in Ubuntu WSL2.</boundary>
+    <perimeter id="perim_ohmenrah" status="AIR_GAPPED_1_TO_1">Ohmenrah Technologies LLC (/home/jameshood118/projects/ohmenrah) maintains isolated .venv, .gitignore, and context files; never merge client NDA data into general Saiph House repositories.</perimeter>
+    <security_rule id="sec_pii_genomic_data">Block .env*, raw exports, SQLite databases, genomic files, binary media bloat, and *:Zone.Identifier sidecars via .gitignore (preserving paper/*.pdf publication artifacts).</security_rule>
+  </boundaries_and_exclusions>
+  <tech_stack>
+    <runtime>Python 3.12.3 (uv .venv + editable saiph-core) | Markdown / Academic Preprint PDF | Zenodo GitHub Integration (.zenodo.json + CITATION.cff)</runtime>
+    <linters_and_tests>./scripts/precheck.sh (XML ElementTree validation, .zenodo.json schema check, staged secret/sidecar firewall)</linters_and_tests>
+  </tech_stack>
+  <repository_map>
+    <dir path="paper/">Working paper PDF release artifacts</dir>
+    <dir path="specs/">Feral MHFA setup specifications, execution prompt suite, and provenance ledgers</dir>
+    <dir path="scripts/">Repository precheck and build verification scripts</dir>
+    <file path=".zenodo.json">Primary Zenodo metadata descriptor (CC-BY-4.0, publication/workingpaper)</file>
+    <file path="CITATION.cff">GitHub Citation File Format v1.2.0 descriptor</file>
+    <file path="context.xml">Append-only S.A.F.E.H.O.O.D. repository state and roadmap ledger</file>
+  </repository_map>
+  <ordered_execution_roadmap>
+    <step order="1" status="COMPLETED">Initialized /home/jameshood118/projects/feral-mental-health-first-aid with standard S.A.F.E.H.O.O.D. tooling, SSH commit signing, precheck gate, .zenodo.json, CITATION.cff, CC-BY-4.0 LICENSE, and context.xml.</step>
+    <step order="2" status="IN_PROGRESS">Verify current working-paper PDF in paper/ and push baseline repository state to origin/main (without minting Zenodo DOI yet).</step>
+    <step order="3" status="QUEUED">Execute SH-UBCE-PREFLIGHT-001 (US-202) pre-flight text/typography polish pass on feat/zenodo-v1-preflight branch, regenerate clean v1.0.0 PDF, link repo in Zenodo settings, and publish v1.0.0 GitHub Release to mint permanent DOI.</step>
+  </ordered_execution_roadmap>
+  <backlog>
+    <item id="FMHFA-001" status="QUEUED">Run SH-UBCE-PREFLIGHT-001 (US-202) audit pass: confirm author provenance framing, strip any residual NAICS charter drift if desired for academic preprint, hedge SNP phrasing, and verify LaTeX rendering.</item>
+    <item id="FMHFA-002" status="QUEUED">Add Markdown source files (feral-mhfa-project-setup-spec.md and feral-mhfa-execution-prompts.md) into specs/ and regenerate clean v1.0.0 preprint PDF.</item>
+  </backlog>
+  <delta_log>
+    <entry version="1.0.0" timestamp="2026-12-16T09:50:00-05:00">Initialized standardized append-only context.xml, uv .venv linked to saiph-core, SSH commit signing, precheck.sh gate, CC-BY-4.0 LICENSE, .zenodo.json, and CITATION.cff for feral-mental-health-first-aid.</entry>
+  </delta_log>
+</project_context_override>

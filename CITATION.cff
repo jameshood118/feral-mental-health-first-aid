@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you cite this working paper or framework, please preserve full multi-author provenance under the Isaac Protocol."
+title: "Feral Mental Health First Aid (Feral MHFA): Deconstructing Institutional Paternalism, Environment Optimization, and Autonomous Node Preservation"
+type: report
+version: 0.1.0-preprint
+date-released: 2026-12-16
+license: CC-BY-4.0
+repository-code: "https://github.com/jameshood118/feral-mental-health-first-aid"
+authors:
+  - family-names: "Hood"
+    given-names: "James Jerrell"
+    affiliation: "Saiph House LLC"
+  - family-names: "Trumble"
+    given-names: "Sarah Springsteen"
+    affiliation: "The Job Applicant Perspective, LLC"
+  - family-names: "Sterling"
+    given-names: "Ronald M."
+    affiliation: "The Sterling Institute"
+  - family-names: "O'Neal"
+    given-names: "Christine Marie"
+    affiliation: "Saiph House LLC"
+keywords:
+  - "Feral Mental Health First Aid"
+  - "SAFEHOOD"
+  - "Human OS"
+  - "Sensory Amplification Syndrome"
+  - "High-Gain Data Conflict Monitoring"
+  - "Heterodox Economics"
