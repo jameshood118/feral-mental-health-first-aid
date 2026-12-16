@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<project_context_override id="FERAL_MHFA_REPO" parent_master="wsl_python_ecosystem_context.xml" version="1.0.0" last_audited="2026-12-16T09:50:00-05:00">
+<project_context_override id="FERAL_MHFA_REPO" parent_master="wsl_python_ecosystem_context.xml" version="1.1.0" last_audited="2026-12-16T10:00:00-05:00">
   <metadata>
     <owner>James Jerrell Hood (jameshood118)</owner>
     <entity>Saiph House LLC (EIN: 42-4369705)</entity>
@@ -8,7 +8,7 @@
     <local_path>/home/jameshood118/projects/feral-mental-health-first-aid</local_path>
     <repository_origin>git@github.com:jameshood118/feral-mental-health-first-aid.git</repository_origin>
     <active_branch>main</active_branch>
-    <head_commit>INITIAL_BOOTSTRAP</head_commit>
+    <head_commit>0e48033</head_commit>
     <purpose>Canonical repository and Zenodo DOI staging ground for the Feral Mental Health First Aid (Feral MHFA) working paper, provenance ledger, and execution specifications.</purpose>
     <append_only_invariant status="ENFORCED">
       <rule>STRICT APPEND-ONLY LOGGING: Never delete, truncate, compress, or overwrite existing XML nodes or historical registry entries during updates. Preserve all prior snapshots and append new timestamped &lt;delta_log&gt; entries chronologically so line count and historical provenance strictly increase.</rule>
@@ -66,7 +66,7 @@
   </repository_map>
   <ordered_execution_roadmap>
     <step order="1" status="COMPLETED">Initialized /home/jameshood118/projects/feral-mental-health-first-aid with standard S.A.F.E.H.O.O.D. tooling, SSH commit signing, precheck gate, .zenodo.json, CITATION.cff, CC-BY-4.0 LICENSE, and context.xml.</step>
-    <step order="2" status="IN_PROGRESS">Verify current working-paper PDF in paper/ and push baseline repository state to origin/main (without minting Zenodo DOI yet).</step>
+    <step order="2" status="COMPLETED">Verify current working-paper PDF in paper/ and push baseline repository state to origin/main (without minting Zenodo DOI yet).</step>
     <step order="3" status="QUEUED">Execute SH-UBCE-PREFLIGHT-001 (US-202) pre-flight text/typography polish pass on feat/zenodo-v1-preflight branch, regenerate clean v1.0.0 PDF, link repo in Zenodo settings, and publish v1.0.0 GitHub Release to mint permanent DOI.</step>
   </ordered_execution_roadmap>
   <backlog>
@@ -75,5 +75,6 @@
   </backlog>
   <delta_log>
     <entry version="1.0.0" timestamp="2026-12-16T09:50:00-05:00">Initialized standardized append-only context.xml, uv .venv linked to saiph-core, SSH commit signing, precheck.sh gate, CC-BY-4.0 LICENSE, .zenodo.json, and CITATION.cff for feral-mental-health-first-aid.</entry>
+    <entry version="1.1.0" timestamp="2026-12-16T10:00:00-05:00">Ingested 2 working-paper PDF artifacts into paper/ (stripped Zone.Identifier sidecars), updated head_commit to 0e48033, marked roadmap step 2 COMPLETED, and staged baseline release on origin/main prior to Zenodo DOI linking.</entry>
   </delta_log>
 </project_context_override>
