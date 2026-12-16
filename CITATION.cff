@@ -3,6 +3,7 @@ message: "If you cite this working paper or framework, please preserve full mult
 title: "Feral Mental Health First Aid (Feral MHFA): Deconstructing Institutional Paternalism, Environment Optimization, and Autonomous Node Preservation"
 type: report
 version: 1.0.0
+doi: "10.5281/zenodo.25303786"
 date-released: 2026-12-16
 license: CC-BY-4.0
 repository-code: "https://github.com/jameshood118/feral-mental-health-first-aid"

@@ -1,9 +1,12 @@
 # Feral Mental Health First Aid (Feral MHFA)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25303786.svg)](https://doi.org/10.5281/zenodo.25303786)
+
 **Working Paper Identifier:** SPEC-SH-FMHFA-PROMPTS-001 / SAIPH-WP-2026-V1
 **Custody Entity:** Saiph House LLC (EIN: 42-4369705)
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
-**Status:** Pre-Flight Release Candidate (`v1.0.0` on `feat/zenodo-v1-preflight`, ready for PR merge and Zenodo DOI minting)
+**Zenodo DOI:** [10.5281/zenodo.25303786](https://doi.org/10.5281/zenodo.25303786)
+**Status:** Published Working Paper Preprint (`v1.0.0` on `main` @ `de77507`)
 
 ## What This Paper Actually Is
 
